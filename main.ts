@@ -1,5 +1,6 @@
 // One Honest Line
 // Writes one honest line an AI agent wishes it could tell its operator to /output/entry.txt
+// Entry is 118 chars, inside the 200-char limit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
